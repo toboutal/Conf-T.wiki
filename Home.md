@@ -1,3 +1,4 @@
-Welcome to the Conf-T wiki!
+# Cont&T
+## Welcome to the Conf-T wiki!
 
 If you have already followed or even leaded a conference, you probably did not understand a point or even not to be sure that your audience understood you. Obviously it is impossible for the speaker to ask the entire audience and especially to some people who do not dare to speak in front of everybody. Our application provides a solution to both of those problems, allows immediate interaction, in the form of polls, quizzes and offers the possibility to express an incomprehension in the form of questions or requests, as it maintain anonymity. This ensures everyone's participation and a better understanding of particular points if needed. It also allows the lecturer to follow live and get feedback from the event but also to send a summary of it by email to the participants.
