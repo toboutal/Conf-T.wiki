@@ -1,3 +1,4 @@
+The persona are imaginary characters, representing the audience targeted by our application.
 
 ![](https://github.com/toboutal/Conf-T/blob/master/project-ressources/images/Agnes%20Smith.png)
 
