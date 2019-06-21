@@ -24,6 +24,7 @@ he has the possibility to modify or delete the 2 answer fields
 The poll will appear in the bottom field.
 
 The poll item created should be :
+
     • selected to be send to the avalable poll on the main speaker screen
     • modified (resent to the upper created poll field)
     • deleted
