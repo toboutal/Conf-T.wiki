@@ -2,7 +2,7 @@
 
 he goes on the home page of the application :
 
-<img src="project-ressources/images/HomePage.png" alt="Home page">
+<img src="https://github.com/toboutal/Conf-T/blob/master/project-ressources/images/HomePage.png" alt="Home page">
 
 He click on the speaker button to identify him and go on his space work :
 
