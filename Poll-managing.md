@@ -2,7 +2,7 @@
 
 he goes on the home page of the application :
 
-![home page](project-ressources/images/HomePage.png)
+![Home page](project-ressources/images/HomePage.png)
 
 He click on the speaker button to identify him and go on his space work :
 
