@@ -1,8 +1,8 @@
-The speaker will make a poll
+# The speaker will make a poll
 
 he goes on the home page of the application :
 
-
+![Home page](project-ressources/images/Home page (1).png)
 
 He click on the speaker button to identify him and go on his space work :
 
